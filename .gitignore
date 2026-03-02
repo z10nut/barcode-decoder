@@ -1,0 +1,13 @@
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.idea/
+*.class
+*.zip
+*.zip:Zone.Identifier
+InitialBarcodes/
+MyBarcodesInput/
+ProcessedBarcodes/
+MyBarcodesOutput/
